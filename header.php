@@ -33,7 +33,7 @@
 						</div>
 						<div class="header-navbar__end">
 							<div class="header-navbar__burger" data-component="burger">
-								<a href="#">
+								<a href="#" aria-label="<?php esc_attr_e( 'Menu', 'listinghive' ); ?>">
 									<i class="fas fa-bars"></i>
 									<?php if ( function_exists( 'hivepress' ) && hivepress()->request->get_context( 'notice_count' ) ) : ?>
 										<small><?php echo esc_html( hivepress()->request->get_context( 'notice_count' ) ); ?></small>

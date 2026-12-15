@@ -3,6 +3,7 @@ name: Compile assets
 on:
   push:
     branches-ignore: [ main, master ]
+    paths: [ '**.less', '**.css', '**.js' ]
 
   workflow_dispatch:
 
@@ -21,6 +22,9 @@ jobs:
 
       - name: Generate RTL styles
         run: npx --yes rtlcss@4 style.css style-rtl.css
+
+      - name: Minify assets
+        uses: hivepress/action-minify-assets@v2.1
 
       - name: Commit changes
         run: |

@@ -1,7 +1,7 @@
 === ListingHive ===
 Contributors: hivepress
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.2.13
 License: GPLv3
@@ -13,7 +13,7 @@ A multipurpose WordPress theme that allows you to build any type of directory or
 
 ListingHive is a multipurpose WordPress theme designed for directories, classifieds, and marketplaces. By default, it's a lightweight yet customizable blog theme that allows changing colors, fonts, and backgrounds to match your brand. Paired with the [HivePress](https://wordpress.org/plugins/hivepress/) plugin, it can be used to build any type of directory or listing website — from business directories and job boards to real estate, classified ads, and service marketplaces. There are no niche limitations for listing-based websites, so whether it’s a car dealership, member or staff directory, store locator, event or restaurant guide, neighborhood business directory, or basically any website based on posting and searching listings — ListingHive is a solid choice.
 
-[Demo](https://listinghive.hivepress.io/) | [Docs](https://help.hivepress.io/) | [Support](https://community.hivepress.io/)
+[Demo](https://listinghive.hivepress.io/) | [Docs](https://docs.hivepress.io/themes/listinghive/) | [Support](https://community.hivepress.io/)
 
 ListingHive WordPress Theme, Copyright 2019 HivePress
 ListingHive is distributed under the terms of the GNU GPL
