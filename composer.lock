@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "hivepress/hivetheme",
-            "version": "1.1.6",
+            "version": "1.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hivepress/hivetheme.git",
-                "reference": "534535671bf1cae5b5f0fb5662efc712cd44a381"
+                "reference": "c490ba9acd5fb658901a00b4ea53fdf8748946c5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hivepress/hivetheme/zipball/534535671bf1cae5b5f0fb5662efc712cd44a381",
-                "reference": "534535671bf1cae5b5f0fb5662efc712cd44a381",
+                "url": "https://api.github.com/repos/hivepress/hivetheme/zipball/c490ba9acd5fb658901a00b4ea53fdf8748946c5",
+                "reference": "c490ba9acd5fb658901a00b4ea53fdf8748946c5",
                 "shasum": ""
             },
             "require-dev": {
@@ -32,9 +32,9 @@
             ],
             "description": "A framework for HivePress themes.",
             "support": {
-                "source": "https://github.com/hivepress/hivetheme/tree/1.1.6"
+                "source": "https://github.com/hivepress/hivetheme/tree/1.2.2"
             },
-            "time": "2026-09-17T14:45:50+00:00"
+            "time": "2026-12-15T14:35:56+00:00"
         }
     ],
     "packages-dev": [
